@@ -21,5 +21,7 @@
         \::/____/                \::/    /                \:|   |                  \::/    /                        \::/    /                \::/    /                 ~~                      \::/    /                             
          ~~                       \/____/                  \|___|                   \/____/                          \/____/                  \/____/                                           \/____/                              
 
+```
+
 ## Favicon
 `https://cdn.jsdelivr.net/gh/stagnansi/bara.asia@main/favicon.png`
