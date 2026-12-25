@@ -58,4 +58,4 @@ Source files for [bara.asia](https://bara.asia): pages, blog posts, styling, and
 
 ## License
 
-See [LICENSE](LICENSE) for details.
+This project is released under [CC0 1.0 Universal](LICENSE) (public domain dedication).
