@@ -1,4 +1,4 @@
-# bara.asia
+# `bara.asia`
 
 > Surviving while creating is within reach.
 
