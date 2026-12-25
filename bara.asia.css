@@ -1,0 +1,117 @@
+:root {
+    --bg-dark: #111213;
+    --fg-light: #d6d6d6;
+    --matrix-green: #39ff14;
+    --font: 'IBM Plex Mono', 'SF Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace;
+}
+
+body {
+    padding: 0 20px;
+    margin: 70px auto;
+    max-width: 650px;
+    background-color: var(--bg-dark);
+    color: var(--fg-light);
+    font-family: var(--font);
+    font-size: 0.9rem;
+    line-height: 1.4;
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    max-width: 42em;
+    margin: 15px auto;
+}
+
+a {
+    color: var(--matrix-green);
+    text-decoration: none;
+}
+
+a:hover, a:focus {
+    text-decoration: underline; 
+}
+
+nav {
+    font-size: 0.9rem;
+    margin-top: 1.8rem;
+}
+
+nav a {
+    margin-right: 8px;
+}
+
+.title, nav, time, footer {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+table {
+    width: 100%;
+}
+
+hr {
+    border: 0;
+    border-top: 1px dashed;
+}
+
+img {
+    max-width: 100%;
+}
+
+footer {
+    font-size: smaller;
+    max-width: 37.8rem;
+    margin: auto;
+}
+
+footer:after {
+    content: "Bara © 2026 - 2027";
+    display: block;
+}
+
+.title h1 {
+    font-size: 1.5em;
+    color: var(--fg-light);
+    margin-bottom: -0.9rem;
+}
+
+.title:hover, .title:focus {
+    text-decoration: none;
+}
+
+.inline {
+    width: auto !important;
+}
+
+ul.blog-posts {
+    list-style-type: none;
+    padding: unset;
+}
+
+ul.blog-posts li {
+    display: flex;
+}
+
+ul.blog-posts li span {
+    flex: 0 0 130px;
+}
+
+.upvote-button {
+    display: none !important;
+}
+
+header {
+    max-width: 42em;
+    margin: auto;
+}
+
+.highlight {
+    background-color: var(--bg-dark);
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    overflow-x: auto;
+}
+
+time {
+    font-style: normal;
+}
